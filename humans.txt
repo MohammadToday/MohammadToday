@@ -1,0 +1,19 @@
+/* TEAM */
+  Name: Mohammad Ahmadi Akbari
+  Role: Curious generalist
+  Contact: hello@mohammad.today
+  Site: https://mohammad.today/
+  From: the internet
+
+/* SITE */
+  Standards: HTML5, CSS, vanilla JavaScript — no framework, no build step
+  Structure: index.html, assets/css/main.css, assets/js/main.js, assets/img/
+  Fonts: Inter, Instrument Serif, JetBrains Mono, Caveat, Vazirmatn (Google Fonts)
+  Icons: Tabler Icons — https://tabler.io/icons (MIT)
+  Software: a text editor, a browser, and a lot of curiosity
+  Language: English
+  Last update: 2026-12-17
+
+/* NOTE */
+  If you are reading humans.txt, you are exactly the kind of person this site was made for.
+  Tip: press ~ on the site and type help.
